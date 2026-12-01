@@ -2,7 +2,7 @@
 title: "Python 字符串拼接和格式化有哪几种方式"
 difficulty: 简单
 tags: [字符串, Python]
-order: 0
+order: 3
 ---
 
 ## 回答重点

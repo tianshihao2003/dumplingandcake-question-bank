@@ -2,7 +2,7 @@
 title: "varchar 和 char 有什么区别，怎么选"
 difficulty: 简单
 tags: [数据类型, MySQL]
-order: 0
+order: 7
 ---
 
 ## 回答重点

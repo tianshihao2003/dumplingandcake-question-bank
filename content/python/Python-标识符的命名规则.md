@@ -2,7 +2,7 @@
 title: "Python 标识符的命名规则"
 difficulty: 简单
 tags: [基础语法, Python]
-order: 0
+order: 1
 ---
 
 ## 回答重点

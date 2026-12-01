@@ -2,7 +2,7 @@
 title: "多分支 try/except 的执行顺序"
 difficulty: 中等
 tags: [异常处理, Python]
-order: 0
+order: 29
 ---
 
 ## 回答重点

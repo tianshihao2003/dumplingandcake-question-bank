@@ -2,7 +2,7 @@
 title: "input() 接收到的数据是什么类型，怎么转换"
 difficulty: 简单
 tags: [输入输出, Python]
-order: 0
+order: 4
 ---
 
 ## 回答重点

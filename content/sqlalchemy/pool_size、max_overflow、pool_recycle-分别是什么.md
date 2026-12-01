@@ -2,7 +2,7 @@
 title: "pool_size、max_overflow、pool_recycle 分别是什么"
 difficulty: 中等
 tags: [连接池, SQLAlchemy]
-order: 0
+order: 2
 ---
 
 ## 回答重点

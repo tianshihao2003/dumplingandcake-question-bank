@@ -2,7 +2,7 @@
 title: "Nginx 在前后端之间是怎么转发的"
 difficulty: 困难
 tags: [Nginx, 计算机网络]
-order: 0
+order: 4
 ---
 
 ## 回答重点

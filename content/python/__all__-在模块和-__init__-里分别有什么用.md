@@ -2,7 +2,7 @@
 title: "__all__ 在模块和 __init__ 里分别有什么用"
 difficulty: 中等
 tags: [模块与包, Python]
-order: 0
+order: 23
 ---
 
 ## 回答重点

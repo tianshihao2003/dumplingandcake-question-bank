@@ -2,7 +2,7 @@
 title: "if / elif / else 的完整执行流程"
 difficulty: 简单
 tags: [流程控制, Python]
-order: 0
+order: 6
 ---
 
 ## 回答重点

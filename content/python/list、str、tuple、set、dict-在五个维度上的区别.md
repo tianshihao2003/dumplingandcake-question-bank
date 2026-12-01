@@ -2,7 +2,7 @@
 title: "list、str、tuple、set、dict 在五个维度上的区别"
 difficulty: 中等
 tags: [容器, Python]
-order: 0
+order: 13
 ---
 
 ## 回答重点

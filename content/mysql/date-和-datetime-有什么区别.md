@@ -2,7 +2,7 @@
 title: "date 和 datetime 有什么区别"
 difficulty: 中等
 tags: [数据类型, MySQL]
-order: 0
+order: 6
 ---
 
 ## 回答重点

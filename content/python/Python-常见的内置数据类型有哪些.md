@@ -2,7 +2,7 @@
 title: "Python 常见的内置数据类型有哪些"
 difficulty: 简单
 tags: [基础语法, Python]
-order: 0
+order: 2
 ---
 
 ## 回答重点

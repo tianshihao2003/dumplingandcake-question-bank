@@ -2,7 +2,7 @@
 title: "GET 和 POST 有什么区别，什么时候必须用 POST"
 difficulty: 简单
 tags: [HTTP, 计算机网络]
-order: 0
+order: 3
 ---
 
 ## 回答重点

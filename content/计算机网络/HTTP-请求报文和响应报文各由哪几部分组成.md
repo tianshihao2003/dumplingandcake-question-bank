@@ -2,7 +2,7 @@
 title: "HTTP 请求报文和响应报文各由哪几部分组成"
 difficulty: 中等
 tags: [HTTP, 计算机网络]
-order: 0
+order: 2
 ---
 
 ## 回答重点

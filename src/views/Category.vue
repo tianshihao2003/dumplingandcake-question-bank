@@ -74,6 +74,7 @@ async function share() {
       <table v-if="filtered.length">
         <thead>
           <tr>
+            <th style="width: 76px">序号</th>
             <th>题目</th>
             <th style="width: 100px">难度</th>
             <th style="width: 240px">标签</th>
@@ -81,6 +82,7 @@ async function share() {
         </thead>
         <tbody>
           <tr v-for="q in filtered" :key="q.id">
+            <td class="num">{{ q.no }}</td>
             <td>
               <RouterLink :to="`/q/${q.category}/${q.slug}`">{{ q.title }}</RouterLink>
             </td>

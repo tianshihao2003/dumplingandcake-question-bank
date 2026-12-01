@@ -31,6 +31,13 @@ export const questions = Object.entries(files)
   .filter(Boolean)
   .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title, 'zh'))
 
+// 分类内的题号：按 order 排完再数，筛选时也不会错位
+const counters = {}
+for (const q of questions) {
+  counters[q.category] = (counters[q.category] || 0) + 1
+  q.no = counters[q.category]
+}
+
 export const categories = categoriesJson.map((c) => ({
   ...c,
   count: questions.filter((q) => q.category === c.id).length,

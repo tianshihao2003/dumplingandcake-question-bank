@@ -2,7 +2,7 @@
 title: "事务的四大特性 ACID 是什么"
 difficulty: 中等
 tags: [事务, MySQL]
-order: 0
+order: 11
 ---
 
 ## 回答重点

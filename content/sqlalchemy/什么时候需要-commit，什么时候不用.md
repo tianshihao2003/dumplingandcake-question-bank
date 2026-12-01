@@ -2,7 +2,7 @@
 title: "什么时候需要 commit，什么时候不用"
 difficulty: 中等
 tags: [事务, SQLAlchemy]
-order: 0
+order: 6
 ---
 
 ## 回答重点

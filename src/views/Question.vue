@@ -123,14 +123,14 @@ function judge(value) {
         :class="{ active: item.slug === slug }"
         :title="item.title"
       >
-        {{ item.title }}
+        <span class="qno">{{ item.no }}</span>{{ item.title }}
       </RouterLink>
     </aside>
 
     <main>
       <div class="card qhead">
         <h1>
-          <span class="qno">{{ index + 1 }}.</span>
+          <span class="qno">{{ q.no }}.</span>
           {{ q.title }}
         </h1>
         <div class="qmeta">

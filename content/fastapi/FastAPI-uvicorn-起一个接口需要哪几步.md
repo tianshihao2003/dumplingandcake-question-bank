@@ -2,7 +2,7 @@
 title: "FastAPI + uvicorn 起一个接口需要哪几步"
 difficulty: 简单
 tags: [入门, FastAPI]
-order: 0
+order: 1
 ---
 
 ## 回答重点

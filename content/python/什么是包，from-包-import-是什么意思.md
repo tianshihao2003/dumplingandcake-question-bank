@@ -2,7 +2,7 @@
 title: "什么是包，from 包 import * 是什么意思"
 difficulty: 中等
 tags: [模块与包, Python]
-order: 0
+order: 24
 ---
 
 ## 回答重点

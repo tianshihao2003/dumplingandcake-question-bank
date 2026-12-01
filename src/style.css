@@ -350,6 +350,7 @@ table {
 
 th {
   padding: 10px 20px;
+  white-space: nowrap;
   text-align: left;
   font-size: 13px;
   font-weight: 500;
@@ -370,6 +371,11 @@ tbody tr:hover {
 
 .diff {
   font-size: 13px;
+}
+
+td.num {
+  color: #b6bcc6;
+  font-variant-numeric: tabular-nums;
 }
 
 .diff.简单 {
@@ -456,6 +462,14 @@ tbody tr:hover {
   background: #e8f1ff;
   color: var(--link);
   box-shadow: inset 2px 0 0 var(--link);
+}
+
+.qitem .qno {
+  display: inline-block;
+  min-width: 18px;
+  margin-right: 4px;
+  color: #b6bcc6;
+  font-variant-numeric: tabular-nums;
 }
 
 .qhead {

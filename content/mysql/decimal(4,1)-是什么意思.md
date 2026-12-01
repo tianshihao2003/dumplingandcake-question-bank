@@ -2,7 +2,7 @@
 title: "decimal(4,1) 是什么意思"
 difficulty: 中等
 tags: [数据类型, MySQL]
-order: 0
+order: 5
 ---
 
 ## 回答重点

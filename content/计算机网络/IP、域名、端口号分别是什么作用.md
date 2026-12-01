@@ -2,7 +2,7 @@
 title: "IP、域名、端口号分别是什么作用"
 difficulty: 简单
 tags: [网络基础, 计算机网络]
-order: 0
+order: 1
 ---
 
 ## 回答重点

@@ -2,7 +2,7 @@
 title: "四种请求方式分别对应什么操作，RESTful 有什么好处"
 difficulty: 中等
 tags: [RESTful, FastAPI]
-order: 0
+order: 6
 ---
 
 ## 回答重点

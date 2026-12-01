@@ -2,7 +2,7 @@
 title: "where、group by、having、order by、limit 分别怎么用"
 difficulty: 简单
 tags: [SQL 语法, MySQL]
-order: 0
+order: 9
 ---
 
 ## 回答重点

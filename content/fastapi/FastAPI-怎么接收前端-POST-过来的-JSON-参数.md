@@ -2,7 +2,7 @@
 title: "FastAPI 怎么接收前端 POST 过来的 JSON 参数"
 difficulty: 中等
 tags: [请求参数, FastAPI]
-order: 0
+order: 2
 ---
 
 ## 回答重点

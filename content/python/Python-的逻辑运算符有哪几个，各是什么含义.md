@@ -2,7 +2,7 @@
 title: "Python 的逻辑运算符有哪几个，各是什么含义"
 difficulty: 简单
 tags: [运算符, Python]
-order: 0
+order: 5
 ---
 
 ## 回答重点

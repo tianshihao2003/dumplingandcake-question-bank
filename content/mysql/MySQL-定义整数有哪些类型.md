@@ -2,7 +2,7 @@
 title: "MySQL 定义整数有哪些类型"
 difficulty: 中等
 tags: [数据类型, MySQL]
-order: 0
+order: 4
 ---
 
 ## 回答重点

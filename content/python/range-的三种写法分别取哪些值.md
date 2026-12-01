@@ -2,7 +2,7 @@
 title: "range 的三种写法分别取哪些值"
 difficulty: 简单
 tags: [流程控制, Python]
-order: 0
+order: 9
 ---
 
 ## 回答重点

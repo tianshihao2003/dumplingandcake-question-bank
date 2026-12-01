@@ -2,7 +2,7 @@
 title: "SQLAlchemy 增删改查分别用什么方法"
 difficulty: 简单
 tags: [CRUD, SQLAlchemy]
-order: 0
+order: 3
 ---
 
 ## 回答重点
