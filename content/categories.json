@@ -1,0 +1,65 @@
+[
+  {
+    "id": "java",
+    "title": "Java 面试题",
+    "desc": "Java 作为广泛应用的后端语言，基础、集合、并发、JVM 是面试绕不开的四块。",
+    "icon": "☕",
+    "color": "#e8f0fe"
+  },
+  {
+    "id": "mysql",
+    "title": "MySQL 面试题",
+    "desc": "索引、事务、锁、执行计划，是查你懂不懂数据库的分水岭。",
+    "icon": "🐬",
+    "color": "#e6f4ff"
+  },
+  {
+    "id": "redis",
+    "title": "Redis 面试题",
+    "desc": "缓存三兄弟、持久化、集群与热点 key，实际项目里最容易翻车的地方。",
+    "icon": "🧱",
+    "color": "#fff1f0"
+  },
+  {
+    "id": "network",
+    "title": "计算机网络面试题",
+    "desc": "TCP、HTTP、DNS 这些基础知识，几乎每轮技术面都会问一两道。",
+    "icon": "🌐",
+    "color": "#e6fffb"
+  },
+  {
+    "id": "os",
+    "title": "操作系统面试题",
+    "desc": "进程线程、内存管理、死锁，是理解程序行为的底层基础。",
+    "icon": "🖥️",
+    "color": "#f9f0ff"
+  },
+  {
+    "id": "algorithm",
+    "title": "算法与数据结构",
+    "desc": "常见题型的手写要点和边界条件，面到就写，写完要讲清复杂度。",
+    "icon": "🧮",
+    "color": "#fffbe6"
+  },
+  {
+    "id": "docker",
+    "title": "Docker 面试题",
+    "desc": "Docker 相关的面试题。",
+    "icon": "📘",
+    "color": "#eef2f7"
+  },
+  {
+    "id": "linux",
+    "title": "Linux 面试题",
+    "desc": "Linux 相关的面试题。",
+    "icon": "📘",
+    "color": "#eef2f7"
+  },
+  {
+    "id": "python",
+    "title": "Python 面试题",
+    "desc": "Python 相关的面试题。",
+    "icon": "📘",
+    "color": "#eef2f7"
+  }
+]
