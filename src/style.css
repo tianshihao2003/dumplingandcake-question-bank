@@ -693,6 +693,12 @@ tbody tr:hover {
 }
 
 /* ---------- 响应式 ---------- */
+.qtools,
+.qscrim,
+.drawerhead {
+  display: none;
+}
+
 @media (max-width: 1280px) {
   .qshell {
     grid-template-columns: 220px minmax(0, 1fr) 170px;
@@ -705,7 +711,69 @@ tbody tr:hover {
   .qshell {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .qtools {
+    display: flex;
+    gap: 10px;
+  }
+
+  .qtools button {
+    flex: 1;
+    height: 38px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--card);
+    box-shadow: var(--shadow);
+    color: #5b6270;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .qscrim {
+    display: block;
+    position: fixed;
+    inset: 56px 0 0 0;
+    z-index: 30;
+    background: rgba(31, 35, 41, 0.35);
+  }
+
+  /* 题目列表和目录各自做成全屏抽屉，互不挤压 */
+  .qside,
   .qtoc {
+    position: fixed;
+    inset: 56px 0 0 0;
+    z-index: 31;
+    display: none;
+    max-height: none;
+    padding: 12px;
+    border-radius: 0;
+    overflow: auto;
+  }
+
+  .qside.open,
+  .qtoc.open {
+    display: block;
+  }
+
+  .drawerhead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 4px 10px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .drawerclose {
+    padding: 0 4px;
+    border: 0;
+    background: none;
+    font-size: 16px;
+    color: var(--muted);
+    cursor: pointer;
+  }
+
+  .qtoc .tochead {
     display: none;
   }
 }
@@ -714,10 +782,6 @@ tbody tr:hover {
   .qshell {
     grid-template-columns: 1fr;
     padding: 12px;
-  }
-  .qside {
-    position: static;
-    max-height: 220px;
   }
   .page {
     padding: 12px;

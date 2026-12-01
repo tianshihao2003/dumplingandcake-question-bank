@@ -15,6 +15,8 @@ const kw = ref('')
 const tab = ref('answer')
 const activeToc = ref('')
 const revealed = ref(false)
+// 移动端：题目列表/目录各开一个抽屉，避免挤在一个页面里
+const drawer = ref('')
 
 const sideList = computed(() => {
   const k = kw.value.trim().toLowerCase()
@@ -56,6 +58,7 @@ watch(
     tab.value = 'answer'
     revealed.value = false
     activeToc.value = ''
+    drawer.value = ''
     await nextTick()
     observeHeadings()
     mountWaline()
@@ -99,7 +102,18 @@ function judge(value) {
   </div>
 
   <div v-else class="qshell">
-    <aside class="qside">
+    <div class="qtools">
+      <button @click="drawer = 'list'">📋 题目列表</button>
+      <button v-if="q.toc.length" @click="drawer = 'toc'">🧭 目录</button>
+    </div>
+
+    <div v-if="drawer" class="qscrim" @click="drawer = ''"></div>
+
+    <aside class="qside" :class="{ open: drawer === 'list' }">
+      <div class="drawerhead">
+        题目列表
+        <button class="drawerclose" @click="drawer = ''">✕</button>
+      </div>
       <input v-model="kw" class="q" placeholder="搜索题目" />
       <RouterLink
         v-for="item in sideList"
@@ -156,14 +170,18 @@ function judge(value) {
       </div>
     </main>
 
-    <aside v-if="q.toc.length" class="qtoc">
+    <aside v-if="q.toc.length" class="qtoc" :class="{ open: drawer === 'toc' }">
+      <div class="drawerhead">
+        目录
+        <button class="drawerclose" @click="drawer = ''">✕</button>
+      </div>
       <div class="tochead">目录</div>
       <a
         v-for="t in q.toc"
         :key="t.id"
         :class="['lv' + t.level, { on: activeToc === t.id }]"
         href="#"
-        @click.prevent="jump(t.id)"
+        @click.prevent="jump(t.id); drawer = ''"
       >
         {{ t.text }}
       </a>
