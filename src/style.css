@@ -327,6 +327,11 @@ tbody tr:hover {
 
 .qside {
   padding: 10px;
+  min-width: 0;
+}
+
+.qshell > main {
+  min-width: 0;
 }
 
 .qside input {
@@ -627,7 +632,7 @@ tbody tr:hover {
 
 @media (max-width: 900px) {
   .qshell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .qtoc {
     display: none;

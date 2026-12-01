@@ -9,7 +9,7 @@
   {
     "id": "mysql",
     "title": "MySQL 面试题",
-    "desc": "索引、事务、锁、执行计划，是查你懂不懂数据库的分水岭。",
+    "desc": "数据库概念、表与约束、SQL 语法与事务，以及那些高频关键字。",
     "icon": "🐬",
     "color": "#e6f4ff"
   },
@@ -19,13 +19,6 @@
     "desc": "缓存三兄弟、持久化、集群与热点 key，实际项目里最容易翻车的地方。",
     "icon": "🧱",
     "color": "#fff1f0"
-  },
-  {
-    "id": "network",
-    "title": "计算机网络面试题",
-    "desc": "TCP、HTTP、DNS 这些基础知识，几乎每轮技术面都会问一两道。",
-    "icon": "🌐",
-    "color": "#e6fffb"
   },
   {
     "id": "os",
@@ -58,8 +51,36 @@
   {
     "id": "python",
     "title": "Python 面试题",
-    "desc": "Python 相关的面试题。",
-    "icon": "📘",
-    "color": "#eef2f7"
+    "desc": "从基础语法、容器、函数到面向对象和文件操作，按每天中午讲的主题整理。",
+    "icon": "🐍",
+    "color": "#e3f2fd"
+  },
+  {
+    "id": "ai-应用",
+    "title": "AI 应用面试题",
+    "desc": "大模型的上下文与会话记忆，后面还会补 RAG 和 Agent。",
+    "icon": "🤖",
+    "color": "#ede7f6"
+  },
+  {
+    "id": "fastapi",
+    "title": "FastAPI 面试题",
+    "desc": "接口定义、请求参数接收、统一异常处理，以及前后端联调怎么排错。",
+    "icon": "⚡",
+    "color": "#e8f5e9"
+  },
+  {
+    "id": "sqlalchemy",
+    "title": "SQLAlchemy 面试题",
+    "desc": "连接池参数、CRUD 写法、查询方法与事务提交时机。",
+    "icon": "🧩",
+    "color": "#f3e5f5"
+  },
+  {
+    "id": "计算机网络",
+    "title": "计算机网络面试题",
+    "desc": "IP/域名/端口、HTTP 报文、GET 与 POST，以及 Nginx 的请求链路。",
+    "icon": "🌐",
+    "color": "#e6fffb"
   }
 ]
