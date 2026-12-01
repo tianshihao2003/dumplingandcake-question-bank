@@ -39,15 +39,24 @@ a {
   align-items: center;
   gap: 28px;
   height: 56px;
-  padding: 0 24px;
+  padding: 0 max(24px, calc((100% - 1152px) / 2));
   background: var(--card);
   border-bottom: 1px solid var(--line);
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-size: 15px;
   font-weight: 600;
   color: var(--text);
+}
+
+.brand-avatar {
+  width: 28px;
+  height: 28px;
+  display: block;
 }
 
 .navlinks {
@@ -57,12 +66,36 @@ a {
 }
 
 .navlinks a {
+  position: relative;
   color: #5b6270;
 }
 
-.navlinks a:hover,
+/* 选中时文字下方垫一块蓝色胶囊，参考图的高亮块 */
+.navlinks a::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  right: -7px;
+  top: 9px;
+  bottom: -1px;
+  z-index: -1;
+  border-radius: 7px;
+  background: #d8e9ff;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.navlinks a:hover::before {
+  opacity: 0.55;
+}
+
 .navlinks a.router-link-exact-active {
   color: var(--link);
+  font-weight: 500;
+}
+
+.navlinks a.router-link-exact-active::before {
+  opacity: 1;
 }
 
 .navcount {
@@ -90,6 +123,71 @@ a {
 
 .muted {
   color: var(--muted);
+}
+
+/* ---------- 标签栏 ---------- */
+.tagbar {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  padding: 14px 20px;
+  margin-bottom: 16px;
+  border: 1px solid #cfe0fa;
+  border-radius: var(--radius);
+  background: linear-gradient(90deg, #f6faff, #dbe9ff);
+}
+
+.tagstart {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0 18px 0 4px;
+  border: 0;
+  border-right: 1px solid #c3d8f5;
+  background: none;
+  font-size: 12px;
+  color: #4a6fa5;
+  cursor: pointer;
+}
+
+.tagstart-icon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.tagstart:hover {
+  color: var(--link);
+}
+
+.tagpills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.tagpill {
+  height: 32px;
+  padding: 0 18px;
+  line-height: 32px;
+  border-radius: 999px;
+  background: #fff;
+  color: #4b5563;
+  font-size: 13px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.tagpill:hover {
+  color: var(--link);
+}
+
+.tagpill.on {
+  background: linear-gradient(90deg, #4d9bff, #1677ff);
+  color: #fff;
+  font-weight: 500;
 }
 
 /* ---------- 首页卡片 ---------- */
@@ -555,36 +653,9 @@ tbody tr:hover {
   color: #c6ccd4;
 }
 
-/* 笔记 */
-.notes {
+/* 评论 */
+.comments {
   padding: 20px 24px;
-}
-
-.notes h2 {
-  margin: 0 0 10px;
-  font-size: 15px;
-}
-
-.notes textarea {
-  width: 100%;
-  min-height: 96px;
-  padding: 10px 12px;
-  border: 1px solid #e3e6eb;
-  border-radius: 6px;
-  font: inherit;
-  font-size: 13.5px;
-  resize: vertical;
-  outline: none;
-}
-
-.notes textarea:focus {
-  border-color: var(--link);
-}
-
-.notes .hint {
-  margin-top: 6px;
-  font-size: 12px;
-  color: #b6bcc6;
 }
 
 /* 右侧目录 */

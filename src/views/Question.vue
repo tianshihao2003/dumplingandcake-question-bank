@@ -1,7 +1,7 @@
 <script setup>
-import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { questionsOf, questionById } from '../data'
-import { grade, notes, progress } from '../store'
+import { grade, progress } from '../store'
 
 const props = defineProps({ category: String, slug: String })
 
@@ -21,12 +21,34 @@ const sideList = computed(() => {
   return k ? list.value.filter((x) => x.title.toLowerCase().includes(k)) : list.value
 })
 
-const note = computed({
-  get: () => notes.value[q.value?.id] || '',
-  set: (v) => {
-    notes.value[q.value.id] = v
-  },
-})
+// 评论走博客同款 Waline，按题目 id 分帖
+const walineEl = ref(null)
+let waline = null
+let walineReady
+
+async function mountWaline() {
+  if (!walineEl.value || !q.value) return
+  if (!walineReady) {
+    walineReady = import(/* @vite-ignore */ 'https://unpkg.com/@waline/client@v3/dist/waline.js')
+    const css = document.createElement('link')
+    css.rel = 'stylesheet'
+    css.href = 'https://unpkg.com/@waline/client@v3/dist/waline.css'
+    document.head.appendChild(css)
+  }
+  const { init } = await walineReady
+  waline?.destroy()
+  waline = init({
+    el: walineEl.value,
+    serverURL: 'https://waline.tsh520.cn',
+    path: `/q/${q.value.id}`,
+    lang: 'zh-CN',
+    login: 'disable',
+    pageview: true,
+    wordLimit: [2, 300],
+  })
+}
+
+onMounted(mountWaline)
 
 watch(
   () => q.value?.id,
@@ -36,6 +58,7 @@ watch(
     activeToc.value = ''
     await nextTick()
     observeHeadings()
+    mountWaline()
   },
   { immediate: true }
 )
@@ -55,7 +78,10 @@ function observeHeadings() {
   nodes.forEach((n) => observer.observe(n))
 }
 
-onBeforeUnmount(() => observer?.disconnect())
+onBeforeUnmount(() => {
+  observer?.disconnect()
+  waline?.destroy()
+})
 
 function jump(id) {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -125,10 +151,8 @@ function judge(value) {
         </div>
       </div>
 
-      <div class="card notes">
-        <h2>我的笔记</h2>
-        <textarea v-model="note" placeholder="记自己的理解、易错点、被追问到的细节…"></textarea>
-        <div class="hint">自动保存在本机浏览器，换设备不会同步</div>
+      <div class="card comments">
+        <div ref="walineEl" id="waline"></div>
       </div>
     </main>
 

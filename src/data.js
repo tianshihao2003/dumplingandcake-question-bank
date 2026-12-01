@@ -49,3 +49,7 @@ export function questionsOf(category) {
 export function questionById(category, slug) {
   return questions.find((q) => q.category === category && q.slug === slug)
 }
+
+export function randomQuestion() {
+  return questions[Math.floor(Math.random() * questions.length)]
+}

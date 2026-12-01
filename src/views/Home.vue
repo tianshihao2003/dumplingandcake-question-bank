@@ -1,9 +1,37 @@
 <script setup>
-import { categories, total } from '../data'
+import { useRouter } from 'vue-router'
+import { categories, total, randomQuestion } from '../data'
+
+const router = useRouter()
+
+function start() {
+  const q = randomQuestion()
+  if (q) router.push(`/q/${q.category}/${q.slug}`)
+}
+
+const label = (t) => t.replace(/\s*面试题$/, '')
 </script>
 
 <template>
   <div class="page">
+    <section class="tagbar">
+      <button class="tagstart" @click="start">
+        <span class="tagstart-icon">🎲</span>
+        开刷
+      </button>
+      <div class="tagpills">
+        <RouterLink to="/" class="tagpill on">全部</RouterLink>
+        <RouterLink
+          v-for="c in categories"
+          :key="c.id"
+          :to="`/c/${c.id}`"
+          class="tagpill"
+        >
+          {{ label(c.title) }}
+        </RouterLink>
+      </div>
+    </section>
+
     <div class="grid">
       <RouterLink
         v-for="c in categories"
